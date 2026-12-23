@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-label="A terminal window typing: paid to dilly dally on computers">
+<style>
+  text { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 22px; }
+  .cover, .cur { animation-duration: 12s; animation-iteration-count: infinite; animation-timing-function: steps(1); }
+  .v1 { animation-name: v1; }
+  .v2 { animation-name: v2; }
+  .v3 { animation-name: v3; }
+  .v4 { animation-name: v4; }
+  @keyframes v1 { 0%, 4% { transform: translateX(0); animation-timing-function: steps(6); } 11%, 100% { transform: translateX(87.21875px); } }
+  @keyframes v2 { 0%, 12% { transform: translateX(0); } 12.1%, 100% { transform: translateX(47.609375px); } }
+  @keyframes v3 { 0%, 20% { transform: translateX(0); animation-timing-function: steps(11); } 29%, 100% { transform: translateX(153.234375px); } }
+  @keyframes v4 { 0%, 32% { transform: translateX(0); animation-timing-function: steps(32); } 58%, 100% { transform: translateX(430.5px); } }
+  .m1 { animation-name: m1; } .m2 { animation-name: m2; } .m3 { animation-name: m3; } .m4 { animation-name: m4; } .m5 { animation-name: m5; } .m6 { animation-name: m6; }
+  @keyframes m1 { 0%, 3.99% { opacity: 1; } 4%, 100% { opacity: 0; } }
+  @keyframes m2 { 0%, 3.99% { opacity: 0; } 4%, 11.99% { opacity: 1; } 12%, 100% { opacity: 0; } }
+  @keyframes m3 { 0%, 12.99% { opacity: 0; } 13%, 19.99% { opacity: 1; } 20%, 100% { opacity: 0; } }
+  @keyframes m4 { 0%, 19.99% { opacity: 0; } 20%, 31.99% { opacity: 1; } 32%, 100% { opacity: 0; } }
+  @keyframes m5 { 0%, 31.99% { opacity: 0; } 32%, 59.99% { opacity: 1; } 60%, 100% { opacity: 0; } }
+  @keyframes m6 { 0%, 59.99% { opacity: 0; } 60%, 100% { opacity: 1; } }
+  .s1, .s3, .s4 { animation-duration: 12s; animation-iteration-count: infinite; }
+  .s1 { animation-name: s1; animation-timing-function: steps(6); }
+  @keyframes s1 { 0%, 4% { transform: translateX(0); } 11%, 100% { transform: translateX(79.21875px); } }
+  .s3 { animation-name: s3; animation-timing-function: steps(11); }
+  @keyframes s3 { 0%, 20% { transform: translateX(0); } 29%, 100% { transform: translateX(145.234375px); } }
+  .s4 { animation-name: s4; animation-timing-function: steps(32); }
+  @keyframes s4 { 0%, 32% { transform: translateX(0); } 58%, 100% { transform: translateX(422.5px); } }
+  .ap { animation-duration: 12s; animation-iteration-count: infinite; animation-timing-function: steps(1); opacity: 0; }
+  .p3 { animation-name: p3; } .p5 { animation-name: p5; }
+  @keyframes p3 { 0%, 12.99% { opacity: 0; } 13%, 100% { opacity: 1; } }
+  @keyframes p5 { 0%, 59.99% { opacity: 0; } 60%, 100% { opacity: 1; } }
+  .blink { animation: blink 1.06s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .cover { animation: none; transform: translateX(600px); }
+    .cur { animation: none; opacity: 0; } .m6 { opacity: 1; } .ap { animation: none; opacity: 1; }
+    .blink { animation: none; }
+  }
+</style>
+<defs>
+  <clipPath id="screen"><rect x="1" y="1" width="878" height="338" rx="14"/></clipPath>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.2" fill="#000" opacity=".16"/></pattern>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2128"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <filter id="glow" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#screen)">
+  <rect width="880" height="340" fill="#0b0f14"/>
+  <rect width="880" height="46" fill="url(#title)"/>
+  <line x1="0" y1="46.5" x2="880" y2="46.5" stroke="#262c36"/>
+  <circle cx="28" cy="23" r="6.5" fill="#ff5f57"/><circle cx="50" cy="23" r="6.5" fill="#febc2e"/><circle cx="72" cy="23" r="6.5" fill="#28c840"/>
+  <text x="440" y="29" text-anchor="middle" font-size="14" fill="#7d8590">sam &#8212; zsh</text>
+
+  <text x="56" y="136" fill="#3fb950">sam</text><text x="108.8125" y="136" fill="#7d8590">%</text>
+  <text x="122.015625" y="136" fill="#e6edf3">whoami</text>
+  <rect class="cover v1" x="122.015625" y="112" width="87.21875" height="32" fill="#0b0f14"/>
+
+  <text x="56" y="178" fill="#e6edf3">sam</text>
+  <rect class="cover v2" x="56" y="154" width="47.609375" height="32" fill="#0b0f14"/>
+
+  <g class="ap p3"><text x="56" y="220" fill="#3fb950">sam</text><text x="108.8125" y="220" fill="#7d8590">%</text></g>
+  <text x="122.015625" y="220" fill="#e6edf3">cat job.txt</text>
+  <rect class="cover v3" x="122.015625" y="196" width="153.234375" height="32" fill="#0b0f14"/>
+
+  <text x="56" y="262" fill="#f2cc60" filter="url(#glow)">paid to dilly dally on computers</text>
+  <rect class="cover v4" x="56" y="238" width="430.5" height="32" fill="#0b0f14"/>
+
+  <g class="ap p5"><text x="56" y="304" fill="#3fb950">sam</text><text x="108.8125" y="304" fill="#7d8590">%</text></g>
+
+  <g class="cur m1"><rect class="blink" x="122.015625" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+  <g class="cur m2"><g class="s1"><rect class="blink" x="122.015625" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
+  <g class="cur m3"><rect class="blink" x="122.015625" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+  <g class="cur m4"><g class="s3"><rect class="blink" x="122.015625" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
+  <g class="cur m5"><g class="s4"><rect class="blink" x="56" y="244" width="12" height="24" rx="1" fill="#f2cc60"/></g></g>
+  <g class="cur m6"><rect class="blink" x="122.015625" y="286" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+
+  <rect width="880" height="340" fill="url(#scan)"/>
+  <rect width="880" height="340" fill="url(#vig)"/>
+</g>
+<rect x="1" y="1" width="878" height="338" rx="14" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
