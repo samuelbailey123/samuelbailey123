@@ -51,27 +51,27 @@
   <text x="440" y="29" text-anchor="middle" font-size="14" fill="#7d8590">sam &#8212; zsh</text>
 
   <text x="56" y="136" fill="#3fb950">sam</text><text x="108.8125" y="136" fill="#7d8590">%</text>
-  <text x="122.015625" y="136" fill="#e6edf3">whoami</text>
-  <rect class="cover v1" x="122.015625" y="112" width="87.21875" height="32" fill="#0b0f14"/>
+  <text x="135.21875" y="136" fill="#e6edf3">whoami</text>
+  <rect class="cover v1" x="135.21875" y="112" width="87.21875" height="32" fill="#0b0f14"/>
 
   <text x="56" y="178" fill="#e6edf3">sam</text>
   <rect class="cover v2" x="56" y="154" width="47.609375" height="32" fill="#0b0f14"/>
 
   <g class="ap p3"><text x="56" y="220" fill="#3fb950">sam</text><text x="108.8125" y="220" fill="#7d8590">%</text></g>
-  <text x="122.015625" y="220" fill="#e6edf3">cat job.txt</text>
-  <rect class="cover v3" x="122.015625" y="196" width="153.234375" height="32" fill="#0b0f14"/>
+  <text x="135.21875" y="220" fill="#e6edf3">cat job.txt</text>
+  <rect class="cover v3" x="135.21875" y="196" width="153.234375" height="32" fill="#0b0f14"/>
 
   <text x="56" y="262" fill="#f2cc60" filter="url(#glow)">paid to dilly dally on computers</text>
   <rect class="cover v4" x="56" y="238" width="430.5" height="32" fill="#0b0f14"/>
 
   <g class="ap p5"><text x="56" y="304" fill="#3fb950">sam</text><text x="108.8125" y="304" fill="#7d8590">%</text></g>
 
-  <g class="cur m1"><rect class="blink" x="122.015625" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g>
-  <g class="cur m2"><g class="s1"><rect class="blink" x="122.015625" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
-  <g class="cur m3"><rect class="blink" x="122.015625" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g>
-  <g class="cur m4"><g class="s3"><rect class="blink" x="122.015625" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
+  <g class="cur m1"><rect class="blink" x="135.21875" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+  <g class="cur m2"><g class="s1"><rect class="blink" x="135.21875" y="118" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
+  <g class="cur m3"><rect class="blink" x="135.21875" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+  <g class="cur m4"><g class="s3"><rect class="blink" x="135.21875" y="202" width="12" height="24" rx="1" fill="#e6edf3"/></g></g>
   <g class="cur m5"><g class="s4"><rect class="blink" x="56" y="244" width="12" height="24" rx="1" fill="#f2cc60"/></g></g>
-  <g class="cur m6"><rect class="blink" x="122.015625" y="286" width="12" height="24" rx="1" fill="#e6edf3"/></g>
+  <g class="cur m6"><rect class="blink" x="135.21875" y="286" width="12" height="24" rx="1" fill="#e6edf3"/></g>
 
   <rect width="880" height="340" fill="url(#scan)"/>
   <rect width="880" height="340" fill="url(#vig)"/>
