@@ -7,7 +7,7 @@
   .v3 { animation-name: v3; }
   .v4 { animation-name: v4; }
   @keyframes v1 { 0%, 4% { transform: translateX(0); animation-timing-function: steps(6); } 11%, 100% { transform: translateX(87.21875px); } }
-  @keyframes v2 { 0%, 12% { transform: translateX(0); } 12.1%, 100% { transform: translateX(47.609375px); } }
+  @keyframes v2 { 0%, 12% { transform: translateX(0); } 12.1%, 100% { transform: translateX(192.84375px); } }
   @keyframes v3 { 0%, 20% { transform: translateX(0); animation-timing-function: steps(11); } 29%, 100% { transform: translateX(153.234375px); } }
   @keyframes v4 { 0%, 32% { transform: translateX(0); animation-timing-function: steps(32); } 58%, 100% { transform: translateX(430.5px); } }
   .m1 { animation-name: m1; } .m2 { animation-name: m2; } .m3 { animation-name: m3; } .m4 { animation-name: m4; } .m5 { animation-name: m5; } .m6 { animation-name: m6; }
@@ -54,8 +54,8 @@
   <text x="135.21875" y="136" fill="#e6edf3">whoami</text>
   <rect class="cover v1" x="135.21875" y="112" width="87.21875" height="32" fill="#0b0f14"/>
 
-  <text x="56" y="178" fill="#e6edf3">sam</text>
-  <rect class="cover v2" x="56" y="154" width="47.609375" height="32" fill="#0b0f14"/>
+  <text x="56" y="178" fill="#e6edf3">sam, staff swe</text>
+  <rect class="cover v2" x="56" y="154" width="192.84375" height="32" fill="#0b0f14"/>
 
   <g class="ap p3"><text x="56" y="220" fill="#3fb950">sam</text><text x="108.8125" y="220" fill="#7d8590">%</text></g>
   <text x="135.21875" y="220" fill="#e6edf3">cat job.txt</text>
